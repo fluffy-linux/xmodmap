@@ -24,7 +24,7 @@ dnl Process this file with autoconf to create configure.
 # Initialize Autoconf
 AC_PREREQ([2.60])
 AC_INIT([xmodmap],
-	[1.0.10],
+	[1.0.11],
 	[https://gitlab.freedesktop.org/xorg/app/xmodmap/issues],
 	[xmodmap])
 AC_CONFIG_SRCDIR([Makefile.am])
