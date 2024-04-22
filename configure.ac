@@ -41,7 +41,7 @@ m4_ifndef([XORG_MACROS_VERSION],
 XORG_MACROS_VERSION(1.8)
 XORG_DEFAULT_OPTIONS
 
-AC_CHECK_FUNCS([strncasecmp asprintf])
+AC_CHECK_FUNCS([asprintf])
 
 # Checks for pkg-config packages
 PKG_CHECK_MODULES(XMODMAP, [x11 xproto >= 7.0.25])
