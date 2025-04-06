@@ -195,6 +195,7 @@ main(int argc, char *argv[])
 
     /*
      * scan the arg list once to find out which display to use
+     * or to find arguments that don't need to open a display
      */
 
     for (i = 1; i < argc; i++) {
@@ -217,6 +218,16 @@ main(int argc, char *argv[])
 		    puts(PACKAGE_STRING);
 		    exit(0);
 		}
+		break;
+	    case '-':
+		if (strcmp(arg, "--help") == 0) {
+		    usage(0);
+		}
+		if (strcmp(arg, "--version") == 0) {
+		    puts(PACKAGE_STRING);
+		    exit(0);
+		}
+		break;
 	    }
 	}
     }
