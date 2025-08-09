@@ -330,6 +330,8 @@ static Bool
 parse_keysym(const char *line, int n, char **name, KeySym *keysym)
 {
     *name = copy_to_scratch (line, n);
+    if (*name == NULL)
+	return (False);
     if (!strcmp(*name, "NoSymbol")) {
 	*keysym = NoSymbol;
 	return (True);
