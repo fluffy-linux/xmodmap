@@ -71,7 +71,8 @@ reallocfarray(void *old, size_t num, size_t size)
 {
     static void *new;
 
-    if (size > 0 && num > (SIZE_MAX / size)) /* overflow would happen */
+    if ((size == 0) || (num == 0) ||
+        (num > (SIZE_MAX / size))) /* overflow would happen */
         new = NULL;
     else
         new = realloc(old, num * size);
