@@ -35,6 +35,7 @@ xmodmap_SOURCES =	\
 
 EXTRA_DIST = \
         autogen.sh \
+        meson.build \
         README.md \
 	swap.km
 
