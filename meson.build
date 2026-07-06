@@ -97,8 +97,15 @@ endforeach
 add_project_arguments(common_wflags, language : ['c', 'objc'])
 
 # Checks for library functions
-conf.set('HAVE_ASPRINTF',
-         cc.has_function('asprintf', args: system_extensions) ? '1' : false)
+conf.set(
+  'HAVE_ASPRINTF',
+  cc.has_function(
+    'asprintf',
+    args: system_extensions,
+    prefix: '#include <stdio.h>',
+  ) ? '1' : false,
+  description: 'Define to 1 if you have the \'asprintf\' function.',
+)
 
 # Checks for pkg-config packages
 dep_libx11  = dependency('x11', required: true)
